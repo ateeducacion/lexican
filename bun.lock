@@ -8,7 +8,7 @@
         "@axe-core/playwright": "^4.14.1",
         "@playwright/test": "1.66.0-alpha-2026-11-22",
         "ajv": "^8.20.0",
-        "bun-types": "1.4.5-canary.20261122T140918",
+        "bun-types": "1.4.5",
       },
     },
     "apps/api": {
@@ -190,7 +190,7 @@
 
     "axe-core": ["axe-core@4.14.1", "", {}, "sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ=="],
 
-    "bun-types": ["bun-types@1.4.5-canary.20261122T140918", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-sKhdgMgRPqcM8olfEdBI+pO6gNaZ2P6dIxKlI2o+gdYaDdzTROr3v5VjeppBLQE1ihKt1MlpPSo8l6akjEznzA=="],
+    "bun-types": ["bun-types@1.4.5", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
 
     "cookie-es": ["cookie-es@3.1.1", "", {}, "sha512-UaXxwISYJPTr9hwQxMFYZ7kNhSXboMXP+Z3TRX6f1/NyaGPfuNUZOWP1pUEb75B2HjfklIYLVRfWiFZJyC6Npg=="],
 
