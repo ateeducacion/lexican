@@ -46,7 +46,10 @@ async function main(): Promise<number> {
   });
   const client = new SQL({ url: a.target, max: 2 });
   try {
-    const db: Db = drizzle({ client, codecs: { ...bunSqlPgCodecs, jsonb: jsonbTextCodec } });
+    const db: Db = drizzle({
+      client,
+      codecs: { ...bunSqlPgCodecs(client), jsonb: jsonbTextCodec },
+    });
     const rows = await client.unsafe<{ t: string | null }[]>(
       `select to_regclass('public.users')::text as t`,
     );

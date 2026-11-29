@@ -92,7 +92,10 @@ describe.skipIf(!MARIADB || !PG)('legacy migrator CLI against the fixture', () =
     url.pathname = `/${name}`;
     if (migrated) {
       const client = new SQL({ url: url.toString(), max: 1 });
-      const db: Db = drizzle({ client, codecs: { ...bunSqlPgCodecs, jsonb: jsonbTextCodec } });
+      const db: Db = drizzle({
+        client,
+        codecs: { ...bunSqlPgCodecs(client), jsonb: jsonbTextCodec },
+      });
       await migrateBundled(db, loadMigrations());
       await client.close();
     }

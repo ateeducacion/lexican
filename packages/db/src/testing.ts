@@ -42,7 +42,10 @@ export async function openPostgres(url: string): Promise<TestDb> {
   const target = new URL(url);
   target.pathname = `/${name}`;
   const client = new SQL({ url: target.toString(), max: 4 });
-  const db: Db = drizzlePg({ client, codecs: { ...bunSqlPgCodecs, jsonb: jsonbTextCodec } });
+  const db: Db = drizzlePg({
+    client,
+    codecs: { ...bunSqlPgCodecs(client), jsonb: jsonbTextCodec },
+  });
   await migrateBundled(db, loadMigrations());
   return {
     name: 'postgres',
