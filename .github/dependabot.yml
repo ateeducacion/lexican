@@ -19,8 +19,9 @@ updates:
       # Keep TypeScript on the verified 6.0 minor (docs/adr/0002-stack.md).
       - dependency-name: typescript
         versions: [">=6.1.0"]
-      # Bun types follow the pinned Bun runtime (1.4.2 in the image and CI): upgrade them together.
+      # Bun types follow the pinned Bun runtime / canary test API (docs/adr/0010-bun-test.md): upgrade them together.
       - dependency-name: "@types/bun"
+      - dependency-name: "bun-types"
       # Review Drizzle upgrades together, including RC changes (docs/adr/0003-drizzle-pglite.md).
       - dependency-name: drizzle-orm
         update-types: [version-update:semver-major]

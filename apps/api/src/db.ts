@@ -9,7 +9,10 @@ import { bunSqlPgCodecs, drizzle } from 'drizzle-orm/bun-sql/postgres';
 
 export function openDb(databaseUrl: string): { db: Db; client: SQL } {
   const client = new SQL({ url: databaseUrl, max: 10 });
-  return { db: drizzle({ client, codecs: { ...bunSqlPgCodecs, jsonb: jsonbTextCodec } }), client };
+  return {
+    db: drizzle({ client, codecs: { ...bunSqlPgCodecs(client), jsonb: jsonbTextCodec } }),
+    client,
+  };
 }
 
 /** drizzle-kit migrations: copied next to the bundle by the `build` script, or read from the workspace in dev. */
@@ -32,7 +35,7 @@ function migrationsFolder(): string {
 }
 
 export async function runMigrations(client: SQL): Promise<void> {
-  await migrate(drizzle({ client, codecs: { ...bunSqlPgCodecs, jsonb: jsonbTextCodec } }), {
+  await migrate(drizzle({ client, codecs: { ...bunSqlPgCodecs(client), jsonb: jsonbTextCodec } }), {
     migrationsFolder: migrationsFolder(),
   });
 }
