@@ -20,7 +20,7 @@
         "@lexican/db": "*",
         "@lexican/http": "*",
         "drizzle-orm": "1.0.0-rc.6",
-        "hono": "^4.13.22",
+        "hono": "^4.13.23",
         "proxy-addr": "^2.0.7",
         "zod": "^4.6.7",
       },
@@ -86,7 +86,7 @@
         "@lexican/db": "*",
         "drizzle-orm": "1.0.0-rc.6",
         "fast-xml-parser": "^5.12.1",
-        "hono": "^4.13.22",
+        "hono": "^4.13.23",
       },
     },
     "tools/legacy-migrator": {
@@ -224,7 +224,7 @@
 
     "generate-function": ["generate-function@2.3.1", "", { "dependencies": { "is-property": "^1.0.2" } }, "sha512-eeB5GfMNeevm/GRYq20ShmsaGcmI81kIX2K9XQx5miC8KdHaC6Jm0qQ8ZNeGOi7wYB8OsdxKs+Y2oVuTFuVwKQ=="],
 
-    "hono": ["hono@4.13.22", "", {}, "sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q=="],
+    "hono": ["hono@4.13.23", "", {}, "sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg=="],
 
     "iconv-lite": ["iconv-lite@0.7.3", "", { "dependencies": { "safer-buffer": ">= 2.1.2 < 3.0.0" } }, "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ=="],
 
