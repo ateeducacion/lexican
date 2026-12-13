@@ -17,7 +17,7 @@
     "@lexican/db": "*",
     "@lexican/http": "*",
     "drizzle-orm": "1.0.0-rc.6",
-    "hono": "^4.13.23",
+    "hono": "^5.0.1",
     "proxy-addr": "^2.0.7",
     "zod": "^4.6.7"
   },
