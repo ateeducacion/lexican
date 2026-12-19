@@ -6,9 +6,9 @@
       "name": "lexican",
       "devDependencies": {
         "@axe-core/playwright": "^4.14.1",
-        "@playwright/test": "1.66.0-beta-1796839929000",
+        "@playwright/test": "^1.66.1",
         "ajv": "^8.20.0",
-        "bun-types": "1.4.5-canary.20261129T141056",
+        "bun-types": "1.5.0",
       },
     },
     "apps/api": {
@@ -100,9 +100,6 @@
       },
     },
   },
-  "overrides": {
-    "playwright-core": "1.66.0-alpha-2026-11-22",
-  },
   "packages": {
     "@axe-core/playwright": ["@axe-core/playwright@4.14.1", "", { "dependencies": { "axe-core": "~4.14.1" }, "peerDependencies": { "playwright-core": ">= 1.0.0" } }, "sha512-cSN1ijrWLnlOof22sPN4RtWGSoPpt7GzOVyOKomyhnPsy1fPNoRdBiJAUziuCRs8KoK50kKufiMUFt7itAuwOg=="],
 
@@ -132,7 +129,7 @@
 
     "@oxc-project/types": ["@oxc-project/types@0.161.0", "", {}, "sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg=="],
 
-    "@playwright/test": ["@playwright/test@1.66.0-beta-1796839929000", "", { "dependencies": { "playwright": "1.66.0-beta-1796839929000" }, "bin": { "playwright": "cli.js" } }, "sha512-VsX8fd/xthj+MpXxOMszzg0SNy2gRMipq688fwGrCz4U0tDayOVtBTqV2WTsW7BnH+lVBi89qvpusE9MGqyJjQ=="],
+    "@playwright/test": ["@playwright/test@1.66.1", "", { "dependencies": { "playwright": "1.66.1" }, "bin": { "playwright": "cli.js" } }, "sha512-JDVkFvGJAOGyod8pCw6ts/Xz/IWaL0zo9VFLMRwZhrHocq2jEohmLJo1urZBTISHj2OGodaJX9y+O5Jpi85TgA=="],
 
     "@remix-run/route-pattern": ["@remix-run/route-pattern@0.22.1", "", {}, "sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w=="],
 
@@ -192,7 +189,7 @@
 
     "axe-core": ["axe-core@4.14.1", "", {}, "sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ=="],
 
-    "bun-types": ["bun-types@1.4.5-canary.20261129T141056", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-3KFUmF67WH/r0vqZSVB8rP0ZSgzYEb1qgG3T8Lwoxo/juiByt+nd6ouvgqQCGCcCx9BjBeNFEipGHsi1az4Ouw=="],
+    "bun-types": ["bun-types@1.5.0", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w=="],
 
     "cookie-es": ["cookie-es@3.1.1", "", {}, "sha512-UaXxwISYJPTr9hwQxMFYZ7kNhSXboMXP+Z3TRX6f1/NyaGPfuNUZOWP1pUEb75B2HjfklIYLVRfWiFZJyC6Npg=="],
 
@@ -280,9 +277,9 @@
 
     "picomatch": ["picomatch@4.0.7", "", {}, "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA=="],
 
-    "playwright": ["playwright@1.66.0-beta-1796839929000", "", { "dependencies": { "playwright-core": "1.66.0-beta-1796839929000" }, "bin": { "playwright": "cli.js" } }, "sha512-5NhJ7vA2N0qcyp1ltYDiwJBSJprUslRkjpMSUykG3UZg1zu/tNSvUGk6gbvV7IspM9RKtnHrmScr7UJ3GHNZeg=="],
+    "playwright": ["playwright@1.66.1", "", { "dependencies": { "playwright-core": "1.66.1" }, "bin": { "playwright": "cli.js" } }, "sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw=="],
 
-    "playwright-core": ["playwright-core@1.66.0-alpha-2026-11-22", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-gFJ94I4+u5ScpLa72D6mdJ1MM32ojdagy9YFKodrRokaOMccUBZjNctQeIVBiFRwFYcWVzSYHw9wUkZDOkjaaQ=="],
+    "playwright-core": ["playwright-core@1.66.1", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg=="],
 
     "postcss": ["postcss@8.5.34", "", { "dependencies": { "nanoid": "^3.3.20", "picocolors": "^1.1.1", "source-map-js": "^1.2.4" } }, "sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw=="],
 

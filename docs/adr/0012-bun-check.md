@@ -17,7 +17,7 @@ y `bun build` empaquetan, así que `tsc` solo comprobaba tipos. Bun trae ahora `
    script `check` (lint, tipos y pruebas), y `bun check` lo ejecutaría en lugar del comprobador.
 2. Se elimina la dependencia `typescript`: ningún paquete la necesita.
 3. `bun check` no existe en Bun 1.4.2, así que `pages.yml`, que comprueba tipos antes del despliegue, pasa a canary
-   como `ci.yml` y `release.yml`.
+   como `ci.yml` y `release.yml`. Desde Bun 1.5.0 los tres fijan esa versión estable.
 
 ## Consecuencias
 

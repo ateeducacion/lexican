@@ -19,7 +19,7 @@ updates:
       # Keep TypeScript on the verified 6.0 minor (docs/adr/0002-stack.md).
       - dependency-name: typescript
         versions: [">=6.1.0"]
-      # Bun types follow the pinned Bun runtime / canary test API (docs/adr/0010-bun-test.md): upgrade them together.
+      # Bun types follow the Bun version CI pins (docs/adr/0010-bun-test.md): upgrade them together.
       - dependency-name: "@types/bun"
       - dependency-name: "bun-types"
       # Review Drizzle upgrades together, including RC changes (docs/adr/0003-drizzle-pglite.md).
@@ -27,10 +27,6 @@ updates:
         update-types: [version-update:semver-major]
       - dependency-name: drizzle-kit
         update-types: [version-update:semver-major]
-      # Playwright 1.65's Firefox 159 crashes the demo after login (PGlite start; `Page crashed` in
-      # demo-firefox, reproducible locally). Skip it and take the next release that passes CI.
-      - dependency-name: "@playwright/test"
-        versions: ["1.65.x"]
 
   - package-ecosystem: github-actions
     directory: /

@@ -32,4 +32,6 @@ estas pruebas.
 - CI depende de una versión que cambia a diario: una regresión de canary puede romper la CI sin que cambie el
   repositorio. Es aceptable en un repositorio experimental; cuando una versión estable traiga esa API, CI vuelve a
   fijarla.
+- **Actualización (2026-12-19):** Bun 1.5.0 trae la API `vi` y `bun lint`. CI vuelve a una versión estable fijada
+  (`1.5.0`) y los tipos pasan a `bun-types@1.5.0`.
 - Codecov deja de mostrar ramas y líneas cubiertas a medias.

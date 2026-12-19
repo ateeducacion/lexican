@@ -25,7 +25,7 @@ scripts y las pruebas.
 3. Formato: 100 columnas, comillas simples solo en JavaScript y TypeScript, comas finales e importaciones ordenadas
    por grupos (`sortImports`).
 4. `bun lint` solo existe en Bun canary (la estable 1.4.5 trae `bun fmt`, pero no `bun lint`). Los jobs que ejecutan
-   `bun run lint` ya usan canary.
+   `bun run lint` ya usan canary. Desde Bun 1.5.0, que trae `bun lint`, CI usa esa versión estable.
 
 ## Consecuencias
 
