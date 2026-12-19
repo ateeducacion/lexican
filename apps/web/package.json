@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.1",
-    "@fontsource-variable/lexend": "^5.3.0",
+    "@fontsource-variable/lexend": "^5.3.1",
     "@fontsource/literata": "^5.3.1",
     "@lexican/app": "*",
     "@lexican/core": "*",
