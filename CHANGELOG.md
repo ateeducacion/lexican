@@ -5,6 +5,13 @@ Formato basado en [Keep a Changelog 1.1.0](https://keepachangelog.com/es-ES/1.1.
 
 ## [Sin publicar]
 
+### Cambiado — Bun 1.5 y Playwright 1.66 estables
+
+- CI, Pages y la release pasan de Bun canary a Bun 1.5.0, que ya trae la API `vi` de `bun test`, `bun lint` y
+  `bun check`. `bun-types` pasa a 1.5.0.
+- Playwright 1.66.1 estable sustituye a la alfa. Se elimina el `overrides` de `playwright-core` y la exclusión de
+  Dependabot para la 1.65.
+
 ### Cambiado — `bun check`
 
 - `bun check` sustituye a `tsc` en `bun run typecheck` ([ADR 0012](docs/adr/0012-bun-check.md)): comprueba con las
