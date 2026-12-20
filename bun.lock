@@ -32,7 +32,7 @@
       "name": "@lexican/web",
       "version": "0.0.0",
       "dependencies": {
-        "@electric-sql/pglite": "^0.6.1",
+        "@electric-sql/pglite": "^0.6.3",
         "@fontsource-variable/lexend": "^5.3.1",
         "@fontsource/literata": "^5.3.1",
         "@lexican/app": "*",
@@ -73,7 +73,7 @@
         "drizzle-orm": "1.0.0-rc.6",
       },
       "devDependencies": {
-        "@electric-sql/pglite": "^0.6.1",
+        "@electric-sql/pglite": "^0.6.3",
         "drizzle-kit": "1.0.0-rc.6",
       },
     },
@@ -105,7 +105,7 @@
 
     "@borewit/text-codec": ["@borewit/text-codec@0.2.2", "", {}, "sha512-DDaRehssg1aNrH4+2hnj1B7vnUGEjU6OIlyRdkMd0aUdIUvKXrJfXsy8LVtXAy7DRvYVluWbMspsRhz2lcW0mQ=="],
 
-    "@electric-sql/pglite": ["@electric-sql/pglite@0.6.1", "", {}, "sha512-vdKk6mgzw8uqouCyPa20eNhPafF1OI5LXTvdWBj2plJhDHT2j5ohDdVdZUClJrWwU5MZZB018z68qZec/JmjRw=="],
+    "@electric-sql/pglite": ["@electric-sql/pglite@0.6.3", "", {}, "sha512-iTCYXXUbH81ZxLZ2A79/pOSpVfPlP2lzxmWSCKTfvI6C6MoXuouHPl/PJwSPbvdq9YzJX+Vqp0SmsmykrUAYOQ=="],
 
     "@fontsource-variable/lexend": ["@fontsource-variable/lexend@5.3.1", "", {}, "sha512-kBjVMJ9fHCEq4eItFfuujkrSMOeW/tfCWcbKtjtTG9W1QsVV12r6vRPHmhebJXAPfrJeviZL1AuaZHwoDk09BQ=="],
 
